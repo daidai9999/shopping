@@ -1,0 +1,9 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.shared.json" },
+    { "path": "./tsconfig.miniprogram.json" },
+    { "path": "./tsconfig.cloudfunctions.json" },
+    { "path": "./tsconfig.tests.json" }
+  ]
+}

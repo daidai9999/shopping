@@ -1,0 +1,6 @@
+node_modules/
+dist/
+miniprogram_dist/
+cloudfunctions/**/node_modules/
+package-lock.json
+memory-bank/
